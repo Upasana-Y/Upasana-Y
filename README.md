@@ -7,6 +7,7 @@
 <p align="center">   Turning Data into Insights | Learning Analytics | Solving Business Problems </p>
 
 <p align="center">   <a href="https://www.linkedin.com/in/upasana-yadav-10aba4331">     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />   </a>   <a href="mailto:upasanayadav510@gmail.com">     <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white" />   </a>   <a href="https://github.com/YOUR_USERNAME">     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />   </a> </p>
+
 ---
 
 ## 👩‍💻 About Me
